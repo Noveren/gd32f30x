@@ -1,0 +1,14 @@
+.{
+    .name = .gd32f30x,
+    .version = "0.0.1",
+    .fingerprint =  0x2002bc3360819e2f,
+    .dependencies = .{
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "cmsis",
+        "std",
+        "it_vector_table.c",
+    }
+}

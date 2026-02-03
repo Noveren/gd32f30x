@@ -1,0 +1,7 @@
+.vscode
+**/build
+**/.cache
+**/.zig-cache
+**/zig-out
+**/*.DS_Store
+**/compile_commands.json
